@@ -1,1 +1,1 @@
-Please do vista Streamsavvy.pdf for the report in detail
+Please do vist Streamsavvy.pdf for the report in detail
